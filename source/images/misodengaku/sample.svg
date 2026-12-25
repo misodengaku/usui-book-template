@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="120" viewBox="0 0 200 120">
+  <rect width="200" height="120" fill="#f0f0f0" stroke="#333" stroke-width="2"/>
+  <circle cx="60" cy="60" r="30" fill="#4a90d9"/>
+  <rect x="110" y="35" width="60" height="50" fill="#d94a4a" rx="5"/>
+  <text x="100" y="110" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#333">SVG vector sample</text>
+</svg>
