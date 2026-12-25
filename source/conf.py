@@ -128,7 +128,10 @@ latex_elements = {
     #
     'preamble': '''\\def\\nonewpage{
 \\interlinepenalty=100000
-}''',
+}
+\\usepackage{svg}
+\\svgsetup{inkscape=inkscape, inkscapeformat=pdf}
+''',
     'sphinxsetup': 'AtStartFootnote=\\nonewpage',
 
     # Latex figure (float) alignment
